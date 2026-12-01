@@ -2,6 +2,9 @@
   "schemaVersion": 1,
   "protocolVersion": 1,
   "platform": "windows-amd64",
-  "coreVersion": "20.0.51",
-  "upstreamCommit": "7b66198edacf21476879c130274c417c44963e65"
+  "coreVersion": "20.1.2",
+  "upstreamCommit": "1697efaae32faac3c5d040a83d9e0556699940aa",
+  "revision": 3,
+  "sha256": "342c5fbc5ede3102846cc90c8ed7af9463a9e2dec2f16484acbe8fd6794e660b",
+  "signature": "9xveJ2W2y2pp4sK4YoCrehmrYh89XWNSYl33bBDfNbcBQoizKQIusScATTlcH7wmwjUViYy36lAdbm1eegNdDA=="
 }

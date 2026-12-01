@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "protocolVersion": 1,
+  "platform": "linux-amd64",
+  "coreVersion": "20.1.2",
+  "upstreamCommit": "1697efaae32faac3c5d040a83d9e0556699940aa",
+  "revision": 3,
+  "sha256": "696c7b9b67635eb58c054ee0d4aad0672f2fc05dad073a39fe80791cecebed13",
+  "signature": "maXik4k1/3RYArAAnCJlh/OInYOXlZX5IXQf/E+0vq8FqgTtYw+ITEYhW7cZjegMxXTZtPmEmFfeVgeWYe5HDQ=="
+}
