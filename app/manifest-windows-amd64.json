@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "platform": "windows-amd64",
+  "version": "0.1.12",
+  "file": "UsageBoard-0.1.12-setup.exe",
+  "size": 7552359,
+  "sha256": "094b2dd47ad7681af1c7bd113a522ab05e070966750b50abd98af208b50aef48",
+  "signature": "1OCh0jRMJIQOmmxNGx+7FOopiW61RhEA9qOm3dJ8tlbd+ttx0BNmKfdaLRy4hGTqR0n9UDU9vpQ6jvb6wzZUDQ=="
+}

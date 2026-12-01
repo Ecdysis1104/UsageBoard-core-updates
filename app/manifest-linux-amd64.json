@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "platform": "linux-amd64",
+  "version": "0.1.12",
+  "file": "UsageBoard-0.1.12-linux-x86_64.tar.gz",
+  "size": 7650627,
+  "sha256": "b3a0c53d0af8a80458d0127ce6eea583f34f23188029eca8d00d71282e709527",
+  "signature": "b5CJrNz9dL85eumPTiwN5MdliESBmWvYlRx8/5qXIOm4oYr3xmYHvEzvIFSELI0DMpVTn9rmSY/0j+8vsM9eDA=="
+}
